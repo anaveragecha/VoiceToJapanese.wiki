@@ -2,8 +2,10 @@
 
 * Added tab to either use openai or custom api to chat.
 * Added an indicator in chat to indicate whether you are using openai or custom api.
+* Added an option to select where the custom api is being hosted, for example, oobabooga's api.
 
 ![python_IYh0h6vZTn](https://github.com/anaveragecha/VoiceToJapanese/assets/126992295/46e5dbba-7766-4a0c-b36d-420092bc9db0)
+![python_73dnfK4jEa](https://github.com/anaveragecha/VoiceToJapanese/assets/126992295/d4290357-4fd5-4f2f-9a87-c59792219f51)
 
 ## How to use
 
