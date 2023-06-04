@@ -31,11 +31,12 @@ This is how the running process should go:
 4. If there is no response, wait a few seconds or a minute or two, depends on your model in oobabooga.
 5. Ai should speak back afterwards, and also with TTS.
 
-## Other:
-
 **Should you encounter an error that prevents you from chatting with oobabooga's api, check chatbot.py to see if you have:
 set a valid character, and that you are running your api on the locally on localhost.
 
 If you aren't hosting it locally, you can easily configure it to where the api is hosting if you have it hosted elsewhere by changing it in the settings tab.**
 
 **note: Based on VoiceToJapanese version 1.2.5; This is not perfect and may output some numbers from the response received by the api call.**
+
+## Other:
+If you wanted to run it with a different api instead of oobabooga, you will have to configure the send_user_input_custom_api function to work with a different api. The included function has only been tested on oobabooga's api.
