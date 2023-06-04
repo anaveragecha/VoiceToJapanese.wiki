@@ -36,6 +36,6 @@ This is how the running process should go:
 **Should you encounter an error that prevents you from chatting with oobabooga's api, check chatbot.py to see if you have:
 set a valid character, and that you are running your api on the locally on localhost.
 
-If you aren't hosting it locally, you can easily configure where your api is hosting if you have it hosted elsewhere by changing it in the settings tab.**
+If you aren't hosting it locally, you can easily configure it to where the api is hosting if you have it hosted elsewhere by changing it in the settings tab.**
 
 **note: Based on VoiceToJapanese version 1.2.5; This is not perfect and may output some numbers from the response received by the api call.**
