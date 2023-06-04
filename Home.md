@@ -7,6 +7,8 @@
 ![python_IYh0h6vZTn](https://github.com/anaveragecha/VoiceToJapanese/assets/126992295/46e5dbba-7766-4a0c-b36d-420092bc9db0)
 ![python_73dnfK4jEa](https://github.com/anaveragecha/VoiceToJapanese/assets/126992295/d4290357-4fd5-4f2f-9a87-c59792219f51)
 
+note: The 'Chat using openai' will use the openai api, whereas the 'Chat using api' will use the custom api.
+
 ## How to use
 
 **Before you do anything / take anything from this repo to yours, make sure you have a copy of the ORIGINAL from the main 0Xiaohei0 repo, in case any of errors**
