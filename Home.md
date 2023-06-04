@@ -1,3 +1,8 @@
+## What's new
+
+Added section to either use openai or custom api to chat.
+Added indicator in chat to indicate whether you are using openai or custom api.
+
 ## How to use
 
 **Before you either copy or replace the chatbot.py from this repo to yours, make sure you have a copy of the ORIGINAL from the main 0Xiaohei0 repo, in case any of errors**
@@ -5,7 +10,7 @@
 **Make sure you have oobabooga's webui installed and launched in api mode.**
 **Afterwards, run oobabooga in api mode if you haven't already. (make sure you have all the correct launch args to your model)**
 
-Inside the chatbot.py, assuming you have the one from this repo, you will need to change 'Name' in the send_user_input function's request:
+Inside the chatbot.py, assuming you have the one from this repo, you will need to change 'Name' in the send_user_input_custom_api function's request:
 
 `character': 'Name',`
 
@@ -16,3 +21,5 @@ Run the start.bat from the UI for VoiceToJapanese.
 That should be all. You should be able to use the chat without the need for an OPENAI API.
 
 **Note: Based on VoiceToJapanese version 1.2.5; This is not perfect and may output some numbers from the response received by the api call.**
+**Should you encounter an error that prevents you from chatting with oobabooga's api, refer to chatbot.py to see if you have:
+set a character, and that you are running your api on the localhost. You can easily configure where your api is hosting if you have it hosted elsewhere**
