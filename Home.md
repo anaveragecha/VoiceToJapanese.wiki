@@ -24,6 +24,13 @@ Run the start.bat from the UI for VoiceToJapanese.
 
 That should be all. You should be able to use the chat without the need for an OPENAI API.
 
+Recap:
+1. Run oobabooga in api mode
+2. Run start.bat for UI for VoiceToJapanese
+3. Use the 'Chat using api'
+4. If there is no response, wait a few seconds or a minute or two, depends on your model in oobabooga.
+5. Ai should speak back afterwards, and also with TTS.
+
 ## Other:
 
 **Should you encounter an error that prevents you from chatting with oobabooga's api, check to chatbot.py to see if you have:
