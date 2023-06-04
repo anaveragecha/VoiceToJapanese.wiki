@@ -1,6 +1,6 @@
 ## How to use
 
-**Before you either copy or replace the chatbot.py from this repo, make sure you have a copy of the ORIGINAL from the main 0Xiaohei0 repo, in case any of errors**
+**Before you either copy or replace the chatbot.py from this repo to yours, make sure you have a copy of the ORIGINAL from the main 0Xiaohei0 repo, in case any of errors**
 
 Make sure you have oobabooga's webui installed and launched in api mode.
 
