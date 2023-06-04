@@ -3,6 +3,8 @@
 * Added tab to either use openai or custom api to chat.
 * Added an indicator in chat to indicate whether you are using openai or custom api.
 
+![python_IYh0h6vZTn](https://github.com/anaveragecha/VoiceToJapanese/assets/126992295/46e5dbba-7766-4a0c-b36d-420092bc9db0)
+
 ## How to use
 
 **Before you either copy or replace the chatbot.py from this repo to yours, make sure you have a copy of the ORIGINAL from the main 0Xiaohei0 repo, in case any of errors**
