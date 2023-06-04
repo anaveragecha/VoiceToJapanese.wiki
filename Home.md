@@ -1,6 +1,6 @@
 ## What's new
 
-Added section to either use openai or custom api to chat.
+Added tab to either use openai or custom api to chat.
 Added indicator in chat to indicate whether you are using openai or custom api.
 
 ## How to use
