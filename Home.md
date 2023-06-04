@@ -32,7 +32,7 @@ This is how the running process should go:
 5. Ai should speak back afterwards, and also with TTS.
 
 **Should you encounter an error that prevents you from chatting with oobabooga's api, check chatbot.py to see if you have:
-set a valid character, and that you are running your api on the locally on localhost.**
+set a valid character, and that you are running your api locally on the localhost.**
 
 **If you aren't hosting it locally, you can easily configure it to where the api is hosting if you have it hosted elsewhere by changing the link in the settings tab.**
 
