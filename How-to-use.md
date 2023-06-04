@@ -1,3 +1,5 @@
+**Before you either copy or replace the chatbot.py from this repo, make sure you have a copy of the ORIGINAL from the main 0Xiaohei0 repo, in case any of errors**
+
 Make sure you have oobabooga's webui installed and launched in api mode.
 
 Inside the chatbot.py, assuming you have the one from this repo, you will need to change 'Name' in the send_user_input function's request:
@@ -10,4 +12,4 @@ Afterwards, run oobabooga in api mode if you haven't already. (make sure you hav
 
 Run the start.bat from the UI for VoiceToJapanese.
 
-That should be all.
+That should be all. You should be able to use the chat without the need for an OPENAI API.
