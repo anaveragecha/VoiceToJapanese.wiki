@@ -20,6 +20,13 @@ Run the start.bat from the UI for VoiceToJapanese.
 
 That should be all. You should be able to use the chat without the need for an OPENAI API.
 
-**Note: Based on VoiceToJapanese version 1.2.5; This is not perfect and may output some numbers from the response received by the api call.**
-**Should you encounter an error that prevents you from chatting with oobabooga's api, refer to chatbot.py to see if you have:
-set a character, and that you are running your api on the localhost. You can easily configure where your api is hosting if you have it hosted elsewhere**
+**Note: Based on VoiceToJapanese version 1.2.5; This is not perfect and may output some numbers from the response received by the api call.
+
+Should you encounter an error that prevents you from chatting with oobabooga's api, refer to chatbot.py to see if you have:
+set a character, and that you are running your api on the localhost. You can easily configure where your api is hosting if you have it hosted elsewhere by changing:
+
+`HOST = 'localhost:5000'`
+`URI = f'http://{HOST}/api/v1/chat'`
+
+At the top of the chatbot.py
+**
