@@ -30,8 +30,8 @@ This is how the running process should go:
 1. Run oobabooga in api mode
 2. Run start.bat for UI for VoiceToJapanese
 3. Use the 'Chat using api'
-4. If there is no response, wait a few seconds or a minute or two, depends on your model in oobabooga.
-5. Ai should speak back afterwards, and also with TTS.
+4. If there is no response, wait a few seconds or a minute or two, depends on your model in oobabooga
+5. Ai should speak back afterwards, and also with TTS
 
 **Should you encounter an error that prevents you from chatting with oobabooga's api, check chatbot.py to see if you have:
 set a valid character, and that you are running your api locally on the localhost.**
@@ -40,7 +40,7 @@ set a valid character, and that you are running your api locally on the localhos
 
 ![python_pNm2kAoIYd](https://github.com/anaveragecha/VoiceToJapanese/assets/126992295/6aa46c7d-1f89-40a2-8f3f-1fe4f781e5d8)
 
-**note: Based on VoiceToJapanese version 1.2.5; This is not perfect and may output some numbers from the response received by the api call.**
+**note: Based on VoiceToJapanese version 1.2.5; This is not perfect and may output some numbers from the response received by the api call (unlikely).**
 
 ## Other:
 If you wanted to run it with a different api instead of oobabooga, you will have to configure the send_user_input_custom_api function to work with a different api. The included function has only been tested on oobabooga's api.
