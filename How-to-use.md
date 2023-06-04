@@ -13,3 +13,5 @@ Afterwards, run oobabooga in api mode if you haven't already. (make sure you hav
 Run the start.bat from the UI for VoiceToJapanese.
 
 That should be all. You should be able to use the chat without the need for an OPENAI API.
+
+Note: This is not perfect and may output some numbers from the json file recieved by the api call.
