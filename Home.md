@@ -15,4 +15,4 @@ Run the start.bat from the UI for VoiceToJapanese.
 
 That should be all. You should be able to use the chat without the need for an OPENAI API.
 
-**Note: This is not perfect and may output some numbers from the response received by the api call.**
+**Note: Based on version 1.2.5; This is not perfect and may output some numbers from the response received by the api call.**
