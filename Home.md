@@ -1,3 +1,5 @@
+**note: Based on VoiceToJapanese version 1.2.5; This is not perfect and may output some numbers from the response received by the api call.**
+
 ## What's new
 
 * Added tab to either use openai or custom api to chat.
@@ -40,12 +42,10 @@ set a valid character, and that you are running your api locally on the localhos
 
 ![python_pNm2kAoIYd](https://github.com/anaveragecha/VoiceToJapanese/assets/126992295/6aa46c7d-1f89-40a2-8f3f-1fe4f781e5d8)
 
-**note: Based on VoiceToJapanese version 1.2.5; This is not perfect and may output some numbers from the response received by the api call.**
-
-## Other:
+## Other
 If you wanted to run it with a different api instead of oobabooga, you will have to configure the send_user_input_custom_api function to work with a different api. The included function has only been tested on oobabooga's api.
 
-## Known Errors:
+## Known problems
 If you run into the situation that the AI from oobabooga keeps returning numbers as responses, please head over to the oobabooga webui and reload the character in chat settings.
 Also try to prompt it multiple times with different prompts before and after to see if the numbers still gets returned.
 
