@@ -53,8 +53,8 @@ If you would like to debug this yourself, the response are in chatbot.py in line
 
 `    if response.status_code == 200:`
 
-        `result = response.json()['results'][0]['history']`
+        result = response.json()['results'][0]['history']
 
-        `text_response = result['visible'][-1][1]`
+        text_response = result['visible'][-1][1]`
 
 text_response is what is logged into the chatbox.
