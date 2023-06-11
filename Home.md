@@ -52,7 +52,7 @@ set a valid character, and that you are running your api locally on the localhos
 ## Known issues
 If you run into the situation that the AI from oobabooga keeps returning numbers as responses, please head over to the oobabooga webui and reload the character in chat settings. 
 
-Also, change the preset in the character settings in oobabooga, I recommend using the Novelai-precise preset rather than Llama for this.
+Also, change the preset in the character settings in oobabooga, I recommend using the Novelai-Best guess preset rather than Llama for this.
 
 Also try to prompt it multiple times with different prompts before and after changing the settings to see if the numbers still gets returned.
 
