@@ -50,7 +50,9 @@ set a valid character, and that you are running your api locally on the localhos
 ![python_pNm2kAoIYd](https://github.com/anaveragecha/VoiceToJapanese/assets/126992295/6aa46c7d-1f89-40a2-8f3f-1fe4f781e5d8)
 
 ## Known issues
-If you run into the situation that the AI from oobabooga keeps returning numbers as responses, please head over to the oobabooga webui and reload the character in chat settings. Also, change the preset in the character settings in oobabooga, I recommend using the Novelai-precise preset rather than Llama for this.
+If you run into the situation that the AI from oobabooga keeps returning numbers as responses, please head over to the oobabooga webui and reload the character in chat settings. 
+
+Also, change the preset in the character settings in oobabooga, I recommend using the Novelai-precise preset rather than Llama for this.
 
 Also try to prompt it multiple times with different prompts before and after changing the settings to see if the numbers still gets returned.
 
