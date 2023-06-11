@@ -52,6 +52,8 @@ set a valid character, and that you are running your api locally on the localhos
 ## Other
 If you wanted to run it with a different api instead of oobabooga, you will have to configure the send_user_input_custom_api function to work with a different api. The included function has only been tested on oobabooga's api.
 
+The function can be located in the chatbot.py
+
 ## Known issues
 If you run into the situation that the AI from oobabooga keeps returning numbers as responses, please head over to the oobabooga webui and reload the character in chat settings. Also, change the preset in the character settings in oobabooga, I recommend using the Novelai-precise preset rather than Llama for this.
 
