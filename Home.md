@@ -1,5 +1,7 @@
 **note: Based on VoiceToJapanese version 1.2.5; This is not perfect and may output some numbers from the response received by the api call.**
 
+**This has only been tested on windows, therefore if you are on linux, I am not too sure if the process will be the same**
+
 ## What's new
 
 * Added tab to either use openai or custom api to chat.
@@ -11,9 +13,14 @@
 
 note: The 'Chat using openai' will use the openai api, whereas the 'Chat using api' will use the custom api.
 
-## How to use
-
+## Installation
 **Before you do anything / take anything from this repo to yours, make sure you have a copy of the ORIGINAL from the main 0Xiaohei0 repo, in case any of errors**
+
+There are two ways to install this:
+1. Download the .zip in my releases and follow the steps there.
+2. Replace the 4 changed files with your local repo. (this is only if you already have an installation from either this repo or 0Xiaohei0 or others)
+
+## How to use
 
 **Make sure you have oobabooga's webui installed and launched in api mode.**
 **Afterwards, run oobabooga in api mode if you haven't already. (make sure you have all the correct launch args to your model)**
@@ -45,7 +52,7 @@ set a valid character, and that you are running your api locally on the localhos
 ## Other
 If you wanted to run it with a different api instead of oobabooga, you will have to configure the send_user_input_custom_api function to work with a different api. The included function has only been tested on oobabooga's api.
 
-## Known problems
+## Known issues
 If you run into the situation that the AI from oobabooga keeps returning numbers as responses, please head over to the oobabooga webui and reload the character in chat settings. Also, change the preset in the character settings in oobabooga, I recommend using the Novelai-precise preset rather than Llama for this.
 
 Also try to prompt it multiple times with different prompts before and after changing the settings to see if the numbers still gets returned.
