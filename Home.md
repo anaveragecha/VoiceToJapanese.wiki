@@ -54,18 +54,25 @@ set a valid character, and that you are running your api locally on the localhos
 ![python_pNm2kAoIYd](https://github.com/anaveragecha/VoiceToJapanese/assets/126992295/6aa46c7d-1f89-40a2-8f3f-1fe4f781e5d8)
 
 ## How to use with mrq's gradio api
+0. If you have errors, it may be a dependency issue.
 1. Follow the installation of mrq's repo if you don't have it. (https://git.ecker.tech/mrq/ai-voice-cloning/wiki/Installation)
 2. After installing mrq's repo, launch the webui with `start.bat` (may differ based on your OS)
 3. Launch the UI from VoiceToJapanese and head over to settings and:
 - Change the PATH of mrq's directory to your mrq's directory
+
 ![python_9rf8Rs6eXU](https://github.com/anaveragecha/VoiceToJapanese/assets/126992295/b876ddbb-d294-4134-9e50-c2f400660126)
+
 - After changing your settings, i.e., activating the checkmark for mrq, restart the ui.
+
 4. Launch oobabooga like mentioned above or use openai.
 5. If all is steps are correct, you should not see Japanese speakers on your right of the ui in any of the chats when mrq's checkbox is active. The speakers should also be 'random' which is for random voice, the default. If you want to add more voices, refer to the tortoise wiki or mrq's wiki on how to train them.
+
 ![python_RzguZyJ6wM](https://github.com/anaveragecha/VoiceToJapanese/assets/126992295/919acd73-d9e7-498a-884f-650a67b4ea46)
 
 note: **Switching voice with mrq inside the UI has not been tested.**
+
 note: **As this is intended to all be ran locally, it will take a lot of VRAM & RAM. 12GB+ VRAM and 32GB+ RAM recommended.**
+
 note: **Local tts speed will vary depending on your PC specs, you can try offloading some of the workload to the cloud and access their api from there, but do note that mrq's api has to be on the local main machine. Because of how I coded the audio play for it, you can also change this in the scripts if you feel the need to load it in the cloud.**
 
 ## Known issues
@@ -77,11 +84,9 @@ Also try to prompt it multiple times with different prompts before and after cha
 
 If you would like to debug this yourself, the response are in chatbot.py in lines 131-133.
 
-`    if response.status_code == 200:`
-
+    if response.status_code == 200:
         result = response.json()['results'][0]['history']
-
-        text_response = result['visible'][-1][1]`
+        text_response = result['visible'][-1][1]
 
 text_response is what is logged into the chatbox.
 
