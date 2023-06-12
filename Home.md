@@ -62,7 +62,7 @@ set a valid character, and that you are running your api locally on the localhos
 
 ![python_9rf8Rs6eXU](https://github.com/anaveragecha/VoiceToJapanese/assets/126992295/b876ddbb-d294-4134-9e50-c2f400660126)
 
-- After changing your settings, i.e., activating the checkmark for mrq, restart the ui.
+- After changing your settings, i.e., activating the checkmark/checkbox for mrq, restart the ui.
 
 4. Launch oobabooga like mentioned above or use openai.
 5. If all is steps are correct, you should not see Japanese speakers on your right of the ui in any of the chats when mrq's checkbox is active. The speakers should also be 'random' which is for random voice, the default. If you want to add more voices, refer to the tortoise wiki or mrq's wiki on how to train them.
