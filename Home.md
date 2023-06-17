@@ -73,7 +73,7 @@ note: **Switching voice with mrq inside the UI has not been tested.**
 
 note: **As this is intended to all be ran locally, it will take a lot of VRAM & RAM. 12GB+ VRAM and 32GB+ RAM recommended.**
 
-note: **Local tts speed will vary depending on your PC specs, you can try offloading some of the workload to the cloud and access their api from there, but do note that mrq's api has to be on the local main machine. Because of how I coded the audio play for it, you can also change this in the scripts if you feel the need to load it in the cloud.**
+note: **Local tts speed will vary depending on your PC specs, you can try offloading some of the workload to the cloud and access their api from there, but do note that mrq's api has to be on the local main machine because of how I coded the audio play for it. You can change this in the scripts if you feel the need to load it in the cloud, but you will need to write a way to read and copy the audio file over the cloud to your local machine.**
 
 ## Known issues
 If you run into the situation that the AI from oobabooga keeps returning numbers as responses, please head over to the oobabooga webui and reload the character in chat settings. 
