@@ -1,3 +1,5 @@
+**note: This fork is will no longer be worked on i.e., deprecated. I had forgotten to say this. This fork was made quickly as a quick solution hence the messy code that was added. It is better to use the original repo by 0Xiaohei0 since as of 9/27/2023, there has been a implementation of what this fork essentially does.**
+
 **note: Based on VoiceToJapanese version 1.2.5; This is not perfect and may output some numbers from the response received by the api call.**
 
 **This has only been tested on windows, therefore if you are on linux, I am not too sure if the process will be the same**
